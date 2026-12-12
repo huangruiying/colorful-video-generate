@@ -1,0 +1,8 @@
+/target/
+/runtime/
+.env
+*.part
+
+/tools/__pycache__/
+.DS_Store
+.idea

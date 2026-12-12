@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "剧本到分镜批次",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "规范版本": {
+      "const": "1.1"
+    },
+    "用途": {
+      "type": "string",
+      "minLength": 1
+    },
+    "集号": {
+      "type": "string",
+      "minLength": 1
+    },
+    "输出版本": {
+      "type": "string",
+      "minLength": 1
+    },
+    "状态": {
+      "enum": [
+        "草案",
+        "待确认",
+        "待审阅"
+      ]
+    },
+    "处理范围": {
+      "type": "string",
+      "minLength": 1
+    },
+    "剧本文件": {
+      "type": "string",
+      "minLength": 1
+    },
+    "剧本SHA256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "原文范围": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "起始行": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "结束行": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "起始行",
+        "结束行"
+      ]
+    },
+    "台词清单": {
+      "type": "string",
+      "minLength": 1
+    },
+    "生成段": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "编号": {
+            "type": "string",
+            "minLength": 1
+          },
+          "文件": {
+            "type": "string",
+            "minLength": 1
+          },
+          "图片任务": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "编号",
+          "文件",
+          "图片任务"
+        ]
+      }
+    },
+    "尚未安排台词": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "阻塞原因": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "非配音文字": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "原文行号": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "原文整行": {
+            "type": "string",
+            "minLength": 1
+          },
+          "呈现方式": {
+            "enum": [
+              "屏幕文字"
+            ]
+          },
+          "分类依据": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "原文行号",
+          "原文整行",
+          "呈现方式",
+          "分类依据"
+        ]
+      }
+    }
+  },
+  "required": [
+    "规范版本",
+    "用途",
+    "集号",
+    "输出版本",
+    "状态",
+    "处理范围",
+    "剧本文件",
+    "剧本SHA256",
+    "原文范围",
+    "台词清单",
+    "生成段",
+    "尚未安排台词",
+    "阻塞原因"
+  ]
+}

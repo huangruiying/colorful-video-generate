@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "首帧图片任务",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "规范版本": {
+      "const": "1.1"
+    },
+    "生成段编号": {
+      "type": "string",
+      "minLength": 1
+    },
+    "状态": {
+      "enum": [
+        "待授权生成",
+        "待生成",
+        "已生成待检查",
+        "检查有问题",
+        "通过"
+      ]
+    },
+    "图片描述文件": {
+      "type": "string",
+      "minLength": 1
+    },
+    "生成段JSON": {
+      "type": "string",
+      "minLength": 1
+    },
+    "参考图片": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "目标输出文件": {
+      "type": "string",
+      "minLength": 1,
+      "description": "本集正式稿所在目录/生成素材/版本/图片/生成段编号/首帧_序号.png，写入相对模块根的实际计划路径，不代表已生成。"
+    },
+    "实际输出文件": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "生成工具": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "已查看实际参考图": {
+      "type": "boolean"
+    },
+    "已核对生成图片": {
+      "type": "boolean"
+    },
+    "待确认事项": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "目标宽": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "目标高": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "当前采用版本": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "规范版本",
+    "生成段编号",
+    "状态",
+    "图片描述文件",
+    "生成段JSON",
+    "参考图片",
+    "目标输出文件",
+    "实际输出文件",
+    "生成工具",
+    "已查看实际参考图",
+    "已核对生成图片",
+    "待确认事项",
+    "目标宽",
+    "目标高",
+    "当前采用版本"
+  ]
+}

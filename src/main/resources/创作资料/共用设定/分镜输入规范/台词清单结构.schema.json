@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "全集或场景台词清单",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "规范版本": {
+      "const": "1.1"
+    },
+    "用途": {
+      "type": "string",
+      "minLength": 1
+    },
+    "集号": {
+      "type": "string",
+      "minLength": 1
+    },
+    "台词": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "台词编号": {
+            "type": "string",
+            "minLength": 1
+          },
+          "说话人": {
+            "type": "string",
+            "minLength": 1
+          },
+          "台词原文": {
+            "type": "string",
+            "minLength": 1
+          },
+          "剧本文件": {
+            "type": "string",
+            "minLength": 1
+          },
+          "原文行号": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "原文整行": {
+            "type": "string",
+            "minLength": 1
+          },
+          "参考音频": {
+            "type": "string",
+            "minLength": 1
+          },
+          "实际音频": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "实际时长毫秒": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "说话人依据": {
+            "enum": [
+              "原文明确",
+              "上下文推断待确认"
+            ]
+          }
+        },
+        "required": [
+          "台词编号",
+          "说话人",
+          "台词原文",
+          "剧本文件",
+          "原文行号",
+          "原文整行",
+          "参考音频",
+          "实际音频",
+          "实际时长毫秒",
+          "说话人依据"
+        ]
+      }
+    }
+  },
+  "required": [
+    "规范版本",
+    "用途",
+    "集号",
+    "台词"
+  ]
+}

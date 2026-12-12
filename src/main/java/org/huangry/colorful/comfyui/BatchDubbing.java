@@ -1,4 +1,4 @@
-package org.huangry.colorful;
+package org.huangry.colorful.comfyui;
 
 import com.alibaba.fastjson.JSON;
 import com.alibaba.fastjson.JSONObject;

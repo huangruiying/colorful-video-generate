@@ -1,0 +1,16 @@
+{
+  "applied": {
+    "model_type": "ti2v_2_2_fastwan",
+    "video_length": 49,
+    "resolution": "320x320",
+    "seed": 202601,
+    "num_inference_steps": 3,
+    "generation_time": 37
+  },
+  "duration": 2.041016,
+  "width": 416,
+  "height": 256,
+  "frames": "49",
+  "fps": "24/1",
+  "flags": []
+}

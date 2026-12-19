@@ -1,0 +1,25 @@
+{
+  "image": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/图片/EP02_S01_001_A/首帧_01.png",
+  "prompt": "固定书房中景，保持首帧的暖色平涂、粗线条、人物和道具。画面只有爸爸，始终坐在木书桌前。爸爸伸一只脚，鞋尖轻碰桌下的纸箱公交车，纸箱轻晃一下；爸爸调整坐姿，鞋尖又碰到纸箱；最后用脚轻轻把纸箱公交车沿地面推到桌腿旁，箱体完整，爸爸收脚。构图和镜头固定，没有文字。",
+  "frames": 121,
+  "seed": 202601,
+  "model": "FastWan",
+  "resolutionBudget": "832x480",
+  "resolutionCategory": "480p",
+  "steps": 3,
+  "state": "已下载，待验收",
+  "url": "http://192.168.5.26:7860/gradio_api/file=C:/Users/%E9%BB%84%E7%91%9E%E7%80%9B/AppData/Local/Temp/gradio/b58a699d49ba3d20cd8f180c947c384eb4262d65d74e5d3afcf2d1f90c8d209c/2026-12-13-05h43m55s_seed202601_%E5%9B%BA%E5%AE%9A%E4%B9%A6%E6%88%BF%E4%B8%AD%E6%99%AF%E4%BF%9D%E6%8C%81%E9%A6%96%E5%B8%A7%E7%9A%84%E6%9A%96%E8%89%B2%E5%B9%B3%E6%B6%82.mp4",
+  "eventIds": [
+    "b825c1ba6fc8494f90afbb3057ba8bf5",
+    "78259d7f39aa468f91e17a832894a72c",
+    "48102b82c34147748b948d20d1f638ed",
+    "b761d7f0730c4c3fb1bd51bb081aaa5e",
+    "3e702567607143b2bc51143bcb53dbfa",
+    "69db8bbf8f924d19ae887ded67aca97c",
+    "ba2b8c8b03a04855994269ac6f689225",
+    "fe59b1f9a74244c19729b60ea99b356f",
+    "9a871417b98a4f6394a0faab4317c23b",
+    "f5e0860978614da28056906b9ad19629"
+  ],
+  "bytes": 4638378
+}

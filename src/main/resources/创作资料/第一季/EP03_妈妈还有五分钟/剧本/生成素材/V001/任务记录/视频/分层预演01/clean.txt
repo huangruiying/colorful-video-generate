@@ -1,0 +1,26 @@
+# 根据原线稿检测五官连通区域，保留发际线、下巴和轮廓。
+from functools import lru_cache
+@lru_cache(None)
+def patch(i,q,which):
+ im=source(i)
+ role,x,y,z,w,u,v,r=actors(i)[q]
+ cx,cy=[(x,y),(z,w),(u,v)][which]
+ y0,x0=cy-30,cx-32
+ roi=im[y0:y0+60,x0:x0+64]
+ yy,xx=n.mgrid[-30:30,-32:32]
+ mask=((roi[:,:,1]<156)|(roi[:,:,0]>203)|(roi[:,:,2]<198)).astype('uint8')
+ if which<2:
+  mask[(abs(xx)>min(20,(z-x)*.51))|(yy>min(20,v-cy-6))|(yy<-19)]=0
+ else:
+  mask[(abs(xx)>r+6)|(yy>r*.77+3)|(yy<-min(r*.76+4,v-max(y,w)-7))]=0
+ _,cc,stats,_=c.connectedComponentsWithStats(mask)
+ keep=n.zeros_like(mask)
+ for k,(l,t,ww,hh,area) in enumerate(stats):
+  if not k or area<3:continue
+  near=n.min(((xx/(r*.86 if which==2 else 10))**2+(yy/(r*.62 if which==2 else 10))**2)[cc==k])
+  if near<1:keep[cc==k]=255
+ keep=c.dilate(keep,n.ones((3,3),'uint8'),iterations=2)
+ idx=n.where(keep>0)
+ return (idx[0]+y0,idx[1]+x0)
+@lru_cache(None)
+def source(i):return frame(i)

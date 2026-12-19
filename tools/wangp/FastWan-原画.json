@@ -1,0 +1,8 @@
+{
+  "model": "FastWan",
+  "frames": 121,
+  "seed": 202601,
+  "steps": 3,
+  "resolutionCategory": "480p",
+  "resolutionBudget": "832x480"
+}

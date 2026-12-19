@@ -1,0 +1,61 @@
+已点击生成，等待 WanGP 输出
+Debugger listening on ws://127.0.0.1:9229/32256090-9523-4900-aee3-e5abc502d5e0
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/32256090-9523-4900-aee3-e5abc502d5e0
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+Debugger ending on ws://127.0.0.1:9229/32256090-9523-4900-aee3-e5abc502d5e0
+For help, see: https://nodejs.org/en/docs/inspector
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 432
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/流程示例/提示词优化对照/10秒_新版提示词试片.mp4
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 428
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 430
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/流程示例/提示词优化对照/20秒_新版提示词试片.mp4

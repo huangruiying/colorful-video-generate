@@ -1,0 +1,23 @@
+{
+  "image": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/图片/EP02_S01_002_A/首帧_01.png",
+  "prompt": "严格沿用输入原画的书房、人物和纸箱。固定机位，保留原画细深棕线条、浅奶油墙面、浅棕纸箱车、米白和黄色低饱和服装，房间布局不变。满满穿黄色小熊睡衣和蓝裤，从右侧门口自然走进书房，在纸箱车右侧停下，转脸看爸爸，等了一下，再开口提问。爸爸始终坐在电脑桌前，听见满满后短促伸出右手，食指斜向下指纸箱车，再把手收回桌边。两人的动作小而自然，纸箱车在地面保持原样。无文字、无其他人物、无镜头运动。",
+  "frames": 121,
+  "seed": 202601,
+  "model": "FastWan",
+  "resolutionBudget": "832x480",
+  "resolutionCategory": "480p",
+  "steps": 3,
+  "state": "已下载，待验收",
+  "url": "http://192.168.5.26:7860/gradio_api/file=C:/Users/%E9%BB%84%E7%91%9E%E7%80%9B/AppData/Local/Temp/gradio/83c2820d2e648d2f29fcbac425c095dbcf250684f0ceae8cd1fd5ed56c306678/2026-12-13-09h54m53s_seed202601_%E4%B8%A5%E6%A0%BC%E6%B2%BF%E7%94%A8%E8%BE%93%E5%85%A5%E5%8E%9F%E7%94%BB%E7%9A%84%E4%B9%A6%E6%88%BF%E4%BA%BA%E7%89%A9%E5%92%8C%E7%BA%B8.mp4",
+  "eventIds": [
+    "e55565f388ef4285a29ebf899bd54d77",
+    "43d2da637fc3414598bfd9bf255fb376",
+    "3ee909a22fdb4bfdb15833edc24091c1",
+    "b17083a1950643d29a7b97472e1a327c",
+    "d3d9716eb4244db7a7871c02ff1cc16c",
+    "3922574766a8471fb716b55986bb41f4",
+    "2d63b47609df43588f2a49316a1011cc",
+    "bd761238879c4c0d83ce1dc98e22ae1d"
+  ],
+  "bytes": 4921067
+}

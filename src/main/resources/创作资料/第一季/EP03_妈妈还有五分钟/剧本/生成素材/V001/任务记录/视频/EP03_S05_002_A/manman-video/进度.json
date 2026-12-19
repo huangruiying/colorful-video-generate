@@ -1,0 +1,16 @@
+{
+  "版本": "e05fcb05a2fd",
+  "目录": "src/main/resources/创作资料/第一季/EP03_妈妈还有五分钟/剧本/生成素材/V001/视频/EP03_S05_002_A/manman-video/e05fcb05a2fd",
+  "阶段": "待目检",
+  "输入": {
+    "src/main/resources/创作资料/第一季/EP03_妈妈还有五分钟/剧本/生成素材/V001/分镜/S05/EP03_S05_002/A段/生成段.json": "c058e2bb50686d1312caac59dbc0b993b72f883a62b8e3ac1590273a69b32ccc",
+    "src/main/resources/创作资料/第一季/EP03_妈妈还有五分钟/剧本/生成素材/V001/分镜/S05/EP03_S05_002/A段/图片生成任务.json": "3c4280f563b0b07ff240c9de83e34b25131e057f024fbe498e9ea76e9f5f729c",
+    "src/main/resources/创作资料/第一季/EP03_妈妈还有五分钟/剧本/生成素材/V001/分镜/S05/EP03_S05_002/A段/视频提示词.txt": "8064ee84781f7888049dad2eb4f44a9f6fd1751cb3f5fa0a7a4d48f8fc05bfe6",
+    "src/main/resources/创作资料/第一季/EP03_妈妈还有五分钟/剧本/生成素材/V001/图片/EP03_S05_002_A/首帧_01.png": "e98679dd1819dbec2746a39cb0e603ae5f0b2dd7f26201f5dc59f831ea8d87dd"
+  },
+  "依赖": [],
+  "更新时间": "2026-12-16T10:20:42.497245+08:00",
+  "说明": "已标注五官、动作与道具，正在渲染无配音预演",
+  "视频": "a5dd8bec52b5e10fdc50b89065c934271be2a3996647262fe0f7a14b2ee32b20",
+  "尾帧": "e4dea1a3e78ae8bfeea4d221ecd0913204c707617e0598cf2306207eac35b7b1"
+}

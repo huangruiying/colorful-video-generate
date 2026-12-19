@@ -1,0 +1,878 @@
+EP02 共 97 段，已验收复用 2 段
+[3/97] 生成 EP02_S01_002_B
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 258
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[4/97] 生成 EP02_S01_003_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 257
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[5/97] 生成 EP02_S01_003_B
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 257
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[6/97] 生成 EP02_S01_004_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 258
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[7/97] 生成 EP02_S01_005_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 258
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[8/97] 生成 EP02_S01_006_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 257
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[9/97] 生成 EP02_S01_007_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 260
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[10/97] 生成 EP02_S02_001_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 261
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[11/97] 生成 EP02_S02_002_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 260
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[12/97] 生成 EP02_S02_003_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 261
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[13/97] 生成 EP02_S02_004_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 262
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[14/97] 生成 EP02_S02_005_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 277
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[15/97] 生成 EP02_S02_006_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 247
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[16/97] 生成 EP02_S02_007_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 433
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[17/97] 生成 EP02_S02_008_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 431
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[18/97] 生成 EP02_S02_009_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 435
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[19/97] 生成 EP02_S03_001_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 433
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[20/97] 生成 EP02_S03_002_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 432
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[21/97] 生成 EP02_S03_003_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 436
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[22/97] 生成 EP02_S03_004_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 430
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[23/97] 生成 EP02_S03_005_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 432
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[24/97] 生成 EP02_S03_006_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 430
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[25/97] 生成 EP02_S03_007_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 433
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[26/97] 生成 EP02_S03_008_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 431
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[27/97] 生成 EP02_S03_009_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 430
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[28/97] 生成 EP02_S04_001_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 432
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[29/97] 生成 EP02_S04_002_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 432
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[30/97] 生成 EP02_S04_003_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 431
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[31/97] 生成 EP02_S04_004_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 433
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[32/97] 生成 EP02_S04_005_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 433
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[33/97] 生成 EP02_S04_006_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 428
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[34/97] 生成 EP02_S04_007_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 432
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[35/97] 生成 EP02_S04_008_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 431
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[36/97] 生成 EP02_S04_009_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 434
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[37/97] 生成 EP02_S04_010_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 430
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[38/97] 生成 EP02_S05_001_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 432
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[39/97] 生成 EP02_S05_002_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 431
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[40/97] 生成 EP02_S05_003_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 431
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[41/97] 生成 EP02_S05_004_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 444
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[42/97] 生成 EP02_S05_005_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 449
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[43/97] 生成 EP02_S05_006_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 448
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[44/97] 生成 EP02_S05_007_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 317
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[45/97] 生成 EP02_S05_008_A
+已点击生成，等待 WanGP 输出
+{
+  applied: {
+    model_type: 'ti2v_2_2_fastwan',
+    video_length: 121,
+    resolution: '832x480',
+    seed: 202601,
+    num_inference_steps: 3,
+    generation_time: 431
+  },
+  duration: 5.041016,
+  width: 832,
+  height: 480,
+  frames: '121',
+  fps: '24/1',
+  flags: []
+}
+[46/97] 生成 EP02_S05_009_A
+已点击生成，等待 WanGP 输出
+EP02 共 97 段，已验收复用 2 段
+[3/97] 生成 EP02_S01_002_B
+[4/97] 生成 EP02_S01_003_A
+[5/97] 生成 EP02_S01_003_B
+[6/97] 生成 EP02_S01_004_A
+[7/97] 生成 EP02_S01_005_A
+[8/97] 生成 EP02_S01_006_A
+[9/97] 生成 EP02_S01_007_A
+[10/97] 生成 EP02_S02_001_A
+[11/97] 生成 EP02_S02_002_A
+[12/97] 生成 EP02_S02_003_A
+[13/97] 生成 EP02_S02_004_A
+[14/97] 生成 EP02_S02_005_A
+[15/97] 生成 EP02_S02_006_A
+[16/97] 生成 EP02_S02_007_A
+[17/97] 生成 EP02_S02_008_A
+[18/97] 生成 EP02_S02_009_A
+[19/97] 生成 EP02_S03_001_A
+[20/97] 生成 EP02_S03_002_A
+[21/97] 生成 EP02_S03_003_A
+[22/97] 生成 EP02_S03_004_A
+[23/97] 生成 EP02_S03_005_A
+[24/97] 生成 EP02_S03_006_A
+[25/97] 生成 EP02_S03_007_A
+[26/97] 生成 EP02_S03_008_A
+[27/97] 生成 EP02_S03_009_A
+[28/97] 生成 EP02_S04_001_A
+[29/97] 生成 EP02_S04_002_A
+[30/97] 生成 EP02_S04_003_A
+[31/97] 生成 EP02_S04_004_A
+[32/97] 生成 EP02_S04_005_A
+[33/97] 生成 EP02_S04_006_A
+[34/97] 生成 EP02_S04_007_A
+[35/97] 生成 EP02_S04_008_A
+[36/97] 生成 EP02_S04_009_A
+[37/97] 生成 EP02_S04_010_A
+[38/97] 生成 EP02_S05_001_A
+[39/97] 生成 EP02_S05_002_A
+[40/97] 生成 EP02_S05_003_A
+[41/97] 生成 EP02_S05_004_A
+[42/97] 生成 EP02_S05_005_A
+[43/97] 生成 EP02_S05_006_A
+[44/97] 生成 EP02_S05_007_A
+[45/97] 生成 EP02_S05_008_A
+[46/97] 生成 EP02_S05_009_A
+已点击生成，等待 WanGP 输出
+EP02 共 97 段，已验收复用 2 段
+[3/97] 生成 EP02_S01_002_B
+[4/97] 生成 EP02_S01_003_A
+[5/97] 生成 EP02_S01_003_B
+[6/97] 生成 EP02_S01_004_A
+[7/97] 生成 EP02_S01_005_A
+[8/97] 生成 EP02_S01_006_A
+[9/97] 生成 EP02_S01_007_A
+[10/97] 生成 EP02_S02_001_A
+[11/97] 生成 EP02_S02_002_A
+[12/97] 生成 EP02_S02_003_A
+[13/97] 生成 EP02_S02_004_A
+[14/97] 生成 EP02_S02_005_A
+[15/97] 生成 EP02_S02_006_A
+[16/97] 生成 EP02_S02_007_A
+[17/97] 生成 EP02_S02_008_A
+[18/97] 生成 EP02_S02_009_A
+[19/97] 生成 EP02_S03_001_A
+[20/97] 生成 EP02_S03_002_A
+[21/97] 生成 EP02_S03_003_A
+[22/97] 生成 EP02_S03_004_A
+[23/97] 生成 EP02_S03_005_A
+[24/97] 生成 EP02_S03_006_A
+[25/97] 生成 EP02_S03_007_A
+[26/97] 生成 EP02_S03_008_A
+[27/97] 生成 EP02_S03_009_A
+[28/97] 生成 EP02_S04_001_A
+[29/97] 生成 EP02_S04_002_A
+[30/97] 生成 EP02_S04_003_A
+[31/97] 生成 EP02_S04_004_A
+[32/97] 生成 EP02_S04_005_A
+[33/97] 生成 EP02_S04_006_A
+[34/97] 生成 EP02_S04_007_A
+[35/97] 生成 EP02_S04_008_A
+[36/97] 生成 EP02_S04_009_A
+[37/97] 生成 EP02_S04_010_A
+[38/97] 生成 EP02_S05_001_A
+[39/97] 生成 EP02_S05_002_A
+[40/97] 生成 EP02_S05_003_A
+[41/97] 生成 EP02_S05_004_A
+[42/97] 生成 EP02_S05_005_A
+[43/97] 生成 EP02_S05_006_A
+[44/97] 生成 EP02_S05_007_A
+[45/97] 生成 EP02_S05_008_A
+[46/97] 生成 EP02_S05_009_A
+[46/97] 待补 EP02_S05_009_A：任务可能已受理，先核对队列，避免重复提交：/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_009_A/尝试-02
+[47/97] 生成 EP02_S06_001_A
+已点击生成，等待 WanGP 输出
+[47/97] 失败 EP02_S06_001_A：Command '['node', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs', 'http://192.168.5.26:7860', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/图片/EP02_S06_001_A/首帧_01.png', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_001_A/采用提示词.txt', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_001_A/尝试-01', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/FastWan-原画.json']' returned non-zero exit status 1.
+[48/97] 生成 EP02_S06_002_A
+已点击生成，等待 WanGP 输出
+[48/97] 失败 EP02_S06_002_A：Command '['node', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs', 'http://192.168.5.26:7860', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/图片/EP02_S06_002_A/首帧_02.png', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_002_A/采用提示词.txt', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_002_A/尝试-01', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/FastWan-原画.json']' returned non-zero exit status 1.
+[49/97] 生成 EP02_S06_003_A
+已点击生成，等待 WanGP 输出
+[49/97] 失败 EP02_S06_003_A：Command '['node', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs', 'http://192.168.5.26:7860', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/图片/EP02_S06_003_A/首帧_01.png', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_003_A/采用提示词.txt', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_003_A/尝试-01', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/FastWan-原画.json']' returned non-zero exit status 1.

@@ -1,0 +1,65 @@
+page.waitForFunction: Timeout 1800000ms exceeded.
+    at run (/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs:145:34) {
+  log: [],
+  name: 'TimeoutError'
+}
+Traceback (most recent call last):
+  File "/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/整集生成.py", line 271, in <module>
+    main()
+  File "/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/整集生成.py", line 215, in main
+    attempt = make_segment(args.address, image, STYLE + "\n" + prompt, preset, task_root / name)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/整集生成.py", line 107, in make_segment
+    subprocess.run(
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs', 'http://192.168.5.26:7860', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/图片/EP02_S05_009_A/首帧_01.png', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_009_A/采用提示词.txt', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_009_A/尝试-01', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/FastWan-原画.json']' returned non-zero exit status 1.
+page.waitForFunction: Timeout 1800000ms exceeded.
+    at run (/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs:145:34) {
+  log: [],
+  name: 'TimeoutError'
+}
+Traceback (most recent call last):
+  File "/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/整集生成.py", line 271, in <module>
+    main()
+  File "/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/整集生成.py", line 215, in main
+    attempt = make_segment(args.address, image, STYLE + "\n" + prompt, preset, task_root / name)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/整集生成.py", line 107, in make_segment
+    subprocess.run(
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs', 'http://192.168.5.26:7860', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/图片/EP02_S05_009_A/首帧_01.png', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_009_A/采用提示词.txt', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_009_A/尝试-02', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/FastWan-原画.json']' returned non-zero exit status 1.
+page.waitForFunction: Timeout 1800000ms exceeded.
+    at run (/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs:145:34) {
+  log: [],
+  name: 'TimeoutError'
+}
+page.waitForFunction: Timeout 1800000ms exceeded.
+    at run (/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs:145:34) {
+  log: [],
+  name: 'TimeoutError'
+}
+page.waitForFunction: Timeout 1800000ms exceeded.
+    at run (/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs:145:34) {
+  log: [],
+  name: 'TimeoutError'
+}
+Traceback (most recent call last):
+  File "/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/整集生成.py", line 225, in main
+    attempt = make_segment(args.address, image, STYLE + "\n" + prompt, preset, task_root / name)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/整集生成.py", line 111, in make_segment
+    subprocess.run(
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs', 'http://192.168.5.26:7860', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/图片/EP02_S06_003_A/首帧_01.png', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_003_A/采用提示词.txt', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_003_A/尝试-01', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/FastWan-原画.json']' returned non-zero exit status 1.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/整集生成.py", line 298, in <module>
+    main()
+  File "/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/整集生成.py", line 276, in main
+    raise RuntimeError("连续三段处理失败，需检查服务与下载通道") from error
+RuntimeError: 连续三段处理失败，需检查服务与下载通道

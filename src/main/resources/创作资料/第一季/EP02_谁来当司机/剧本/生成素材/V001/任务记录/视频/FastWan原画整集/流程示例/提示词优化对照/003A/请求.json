@@ -1,0 +1,25 @@
+{
+  "image": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/图片/EP02_S01_003_A/首帧_02.png",
+  "prompt": "切到输入首帧的书房低机位，原画中的浅棕纸箱公交车、白色云形标记、车轮和车牌保持原样。满满在车旁，爸爸坐在椅上看着他。0.0–0.4秒：满满把目光移向车轮，身体向前一点。0.4–1.2秒：满满连贯蹲下，脚保持着地。1.2–1.5秒：满满在车轮旁停稳，目光看向车牌。1.5–5.0秒：满满保持蹲姿检查，爸爸看着他，保留自然短暂停顿。车不移动，不多画人物，不换机位、不加字幕；使用首帧的细深棕描边、暖浅色和平涂。",
+  "frames": 121,
+  "seed": 202601,
+  "model": "FastWan",
+  "resolutionBudget": "832x480",
+  "resolutionCategory": "480p",
+  "steps": 3,
+  "state": "已下载，待验收",
+  "url": "http://192.168.5.26:7860/gradio_api/file=C:/Users/%E9%BB%84%E7%91%9E%E7%80%9B/AppData/Local/Temp/gradio/d4d8e01b0fbd1c086d9fe9740a823b91dec6cef24160ffb35a6a61bacaf5aee5/2026-12-13-13h27m19s_seed202601_%E5%88%87%E5%88%B0%E8%BE%93%E5%85%A5%E9%A6%96%E5%B8%A7%E7%9A%84%E4%B9%A6%E6%88%BF%E4%BD%8E%E6%9C%BA%E4%BD%8D%E5%8E%9F%E7%94%BB%E4%B8%AD.mp4",
+  "eventIds": [
+    "95e55005508642c782b4599e6ea0e0fe",
+    "5e52e617ace24b36b56025fb6cff5a0a",
+    "00401c2f478c4c9c8c15e33a4a504f5b",
+    "db794e43120545f1b708a3f320520e27",
+    "4f7092313d144b74a45a486ee75d4257",
+    "0a5f2a6ea0d8459ebdfe3379d7a46773",
+    "15874beab5ca4b48badcf02c18779e41",
+    "852747533ea840c6b0e90c0b4dafc652",
+    "c46a8909e93943d885f8ba72f99d352c",
+    "f01d52b0dcc64e41ba775083ba9e5546"
+  ],
+  "bytes": 4617386
+}

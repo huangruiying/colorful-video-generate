@@ -1,0 +1,16 @@
+{
+  "duration": 5.041667,
+  "width": 832,
+  "height": 480,
+  "frames": "121",
+  "fps": "24/1",
+  "flags": [
+    "[Parsed_freezedetect_1 @ 0xafd036040] lavfi.freezedetect.freeze_start: 0",
+    "[Parsed_freezedetect_1 @ 0xafd036040] lavfi.freezedetect.freeze_end: 0.916667",
+    "[Parsed_freezedetect_1 @ 0xafd036040] lavfi.freezedetect.freeze_start: 1.125",
+    "[Parsed_freezedetect_1 @ 0xafd036040] lavfi.freezedetect.freeze_end: 2",
+    "[Parsed_freezedetect_1 @ 0xafd036040] lavfi.freezedetect.freeze_start: 2.416667",
+    "[Parsed_freezedetect_1 @ 0xafd036040] lavfi.freezedetect.freeze_end: 3.541667",
+    "[Parsed_freezedetect_1 @ 0xafd036040] lavfi.freezedetect.freeze_start: 4.208333"
+  ]
+}

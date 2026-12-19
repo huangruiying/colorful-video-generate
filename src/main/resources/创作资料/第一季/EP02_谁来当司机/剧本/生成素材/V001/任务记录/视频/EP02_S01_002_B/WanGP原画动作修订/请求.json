@@ -1,0 +1,26 @@
+{
+  "image": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/EP02_S01_002_A/WanGP原画动作修订/局部合成尾帧.png",
+  "prompt": "固定摄影机，完全承接输入画面的书房布置、浅棕纸箱、桌椅和人物位置。满满穿黄色小熊上衣和蓝裤，站在纸箱车右侧，面对爸爸等回答。爸爸仍坐在电脑桌后，看着满满，轻轻左右摇一次头，嘴做一个很短的回答动作，随后恢复自然静止。满满安静听，不重新走进来，不抬手。只允许爸爸头部有小幅动作，其他位置和配色保持首帧的细深棕描边、暖浅棕平涂和奶油白，不移动镜头，不加文字。",
+  "frames": 121,
+  "seed": 202601,
+  "model": "FastWan",
+  "resolutionBudget": "832x480",
+  "resolutionCategory": "480p",
+  "steps": 3,
+  "state": "已下载，待验收",
+  "url": "http://192.168.5.26:7860/gradio_api/file=C:/Users/%E9%BB%84%E7%91%9E%E7%80%9B/AppData/Local/Temp/gradio/9dea0db646e72e64a8ea2cefabd4687360269a1ac61240c47c9819385265d4f0/2026-12-13-06h10m27s_seed202601_%E5%9B%BA%E5%AE%9A%E6%91%84%E5%BD%B1%E6%9C%BA%E5%AE%8C%E5%85%A8%E6%89%BF%E6%8E%A5%E8%BE%93%E5%85%A5%E7%94%BB%E9%9D%A2%E7%9A%84%E4%B9%A6.mp4",
+  "eventIds": [
+    "a46be9baf963475e85ec4f0a001ba27f",
+    "6927ffd747094abe8d32fb5775814f56",
+    "7690d548fbb543f89c961a480f3781ac",
+    "375f00912263446780b6afd53e8d02c0",
+    "2bb39644f9c8469ba84ff9a7e63839a2",
+    "cec987d57a34466984d9cfef5ea6ebe0",
+    "fae497aa710b490a9342716e393b787b",
+    "10a0e1c268754bfdb4d2784c44801cac",
+    "e82ff83ed0dd4308a79fa0d8c7297470",
+    "ec72696a2f0b4f4f9a059a9c58d0ea82",
+    "dd3cb5cf3ea346498a5b3c0b7ea2ed59"
+  ],
+  "bytes": 4762571
+}

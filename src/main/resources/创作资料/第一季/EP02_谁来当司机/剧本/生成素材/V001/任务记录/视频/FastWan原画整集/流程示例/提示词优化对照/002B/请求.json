@@ -1,0 +1,24 @@
+{
+  "image": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/流程示例/提示词优化对照/002A/采用尾帧.png",
+  "prompt": "同一书房门侧机位，从输入尾帧直接接上。保持满满站在车旁、爸爸坐在桌后的距离和朝向，保留原画的脸型、深棕描边及浅色配色。0.0–0.8秒：爸爸看向满满。0.8–1.1秒：爸爸小幅摇头示意没有开车，头部之外保持原姿势。1.1–5.0秒：爸爸自然收住动作，满满站在车边听。箱车、服装、机位和背景保持一致，无字幕，不重复进门，不按暂定时间制作正式口型。",
+  "frames": 121,
+  "seed": 202601,
+  "model": "FastWan",
+  "resolutionBudget": "832x480",
+  "resolutionCategory": "480p",
+  "steps": 3,
+  "state": "已下载，待验收",
+  "url": "http://192.168.5.26:7860/gradio_api/file=C:/Users/%E9%BB%84%E7%91%9E%E7%80%9B/AppData/Local/Temp/gradio/16c6aa43a5d96473e6ed5f1f469ce6b69cb0e72178d641c0c562175cf840d718/2026-12-13-13h20m01s_seed202601_%E5%90%8C%E4%B8%80%E4%B9%A6%E6%88%BF%E9%97%A8%E4%BE%A7%E6%9C%BA%E4%BD%8D%E4%BB%8E%E8%BE%93%E5%85%A5%E5%B0%BE%E5%B8%A7%E7%9B%B4%E6%8E%A5.mp4",
+  "eventIds": [
+    "c1c201f29526420abe0b4312c129e76b",
+    "b77f728596cb4b4c85f3540b77d9cb51",
+    "22de710a61484ab2a2ae9459c0ce1e28",
+    "180fe1d5cfae48fcb9625a5714f78823",
+    "16a28d9fdea746c98df5f679cb6faf7f",
+    "691d1769b64241e7a0d5e0b7ea36ba75",
+    "1e80dca927af4996abd17f6a97338819",
+    "c996143400e44325adfc75fecb2ba32c",
+    "75fa0cef047a45688492397338458801"
+  ],
+  "bytes": 4680761
+}

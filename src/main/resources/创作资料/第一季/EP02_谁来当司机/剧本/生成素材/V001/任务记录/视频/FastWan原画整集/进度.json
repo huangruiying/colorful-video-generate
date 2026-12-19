@@ -1,0 +1,267 @@
+{
+  "集号": "EP02",
+  "总数": 97,
+  "计划": {
+    "批次SHA256": "b9b6bba5e20f72400bb821d13db7a02a065db5f285f77f6d704c183a67165c02",
+    "参数SHA256": "aa598e35b4d162fba03dba0e5598ccdee885d93d0b58f1eef600c83c1571ae52",
+    "复用SHA256": "bf615f897ab877fe2746c443bc9d10e572689bdaea826277a65f1062a943ec40"
+  },
+  "状态": "中断",
+  "完成": {
+    "EP02_S01_001_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/EP02_S01_001_A/按验收流程重制/媒体.mp4",
+      "复用": true,
+      "待目检信号": []
+    },
+    "EP02_S01_002_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/EP02_S01_002_A/按验收流程重制/局部合成.mp4",
+      "复用": true,
+      "待目检信号": []
+    },
+    "EP02_S01_002_B": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S01_002_B/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S01_003_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S01_003_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S01_003_B": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S01_003_B/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S01_004_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S01_004_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": [
+        "活动区超过画面一半，需核对画风与跨镜一致性"
+      ]
+    },
+    "EP02_S01_005_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S01_005_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": [
+        "活动区超过画面一半，需核对画风与跨镜一致性"
+      ]
+    },
+    "EP02_S01_006_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S01_006_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": [
+        "活动区超过画面一半，需核对画风与跨镜一致性"
+      ]
+    },
+    "EP02_S01_007_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S01_007_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": [
+        "活动区超过画面一半，需核对画风与跨镜一致性"
+      ]
+    },
+    "EP02_S02_001_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S02_001_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S02_002_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S02_002_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S02_003_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S02_003_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S02_004_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S02_004_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": [
+        "活动区超过画面一半，需核对画风与跨镜一致性"
+      ]
+    },
+    "EP02_S02_005_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S02_005_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": [
+        "活动区超过画面四成，需核对静止背景和道具是否被重画"
+      ]
+    },
+    "EP02_S02_006_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S02_006_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": [
+        "活动区超过画面四成，需核对静止背景和道具是否被重画"
+      ]
+    },
+    "EP02_S02_007_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S02_007_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S02_008_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S02_008_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S02_009_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S02_009_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S03_001_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S03_001_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": [
+        "活动区超过画面四成，需核对静止背景和道具是否被重画"
+      ]
+    },
+    "EP02_S03_002_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S03_002_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S03_003_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S03_003_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S03_004_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S03_004_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S03_005_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S03_005_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S03_006_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S03_006_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S03_007_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S03_007_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": [
+        "活动区超过画面四成，需核对静止背景和道具是否被重画"
+      ]
+    },
+    "EP02_S03_008_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S03_008_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": [
+        "活动区超过画面四成，需核对静止背景和道具是否被重画"
+      ]
+    },
+    "EP02_S03_009_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S03_009_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S04_001_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S04_001_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S04_002_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S04_002_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S04_003_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S04_003_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S04_004_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S04_004_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S04_005_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S04_005_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S04_006_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S04_006_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S04_007_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S04_007_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S04_008_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S04_008_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S04_009_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S04_009_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S04_010_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S04_010_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S05_001_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_001_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S05_002_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_002_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S05_003_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_003_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S05_004_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_004_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S05_005_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_005_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S05_006_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_006_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S05_007_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_007_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": []
+    },
+    "EP02_S05_008_A": {
+      "视频": "src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_008_A/尝试-01/原画局部合成.mp4",
+      "复用": false,
+      "待目检信号": [
+        "活动区超过画面四成，需核对静止背景和道具是否被重画"
+      ]
+    }
+  },
+  "待补": {
+    "EP02_S05_009_A": "任务可能已受理，先核对队列，避免重复提交：/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S05_009_A/尝试-02",
+    "EP02_S06_001_A": "Command '['node', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs', 'http://192.168.5.26:7860', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/图片/EP02_S06_001_A/首帧_01.png', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_001_A/采用提示词.txt', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_001_A/尝试-01', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/FastWan-原画.json']' returned non-zero exit status 1.",
+    "EP02_S06_002_A": "Command '['node', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs', 'http://192.168.5.26:7860', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/图片/EP02_S06_002_A/首帧_02.png', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_002_A/采用提示词.txt', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_002_A/尝试-01', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/FastWan-原画.json']' returned non-zero exit status 1.",
+    "EP02_S06_003_A": "Command '['node', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp试点.cjs', 'http://192.168.5.26:7860', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/图片/EP02_S06_003_A/首帧_01.png', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_003_A/采用提示词.txt', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/src/main/resources/创作资料/第一季/EP02_谁来当司机/剧本/生成素材/V001/任务记录/视频/FastWan原画整集/EP02_S06_003_A/尝试-01', '/Users/huangry/Documents/newlink-code/code/colorful-video-generate/tools/wangp/FastWan-原画.json']' returned non-zero exit status 1."
+  },
+  "当前": "EP02_S06_003_A",
+  "错误": "连续三段处理失败，需检查服务与下载通道"
+}
